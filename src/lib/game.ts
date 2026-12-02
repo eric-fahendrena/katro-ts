@@ -113,4 +113,8 @@ export default class Game {
       return null;
     }
   }
+
+  getBoard() {
+    return this.board;
+  }
 }
